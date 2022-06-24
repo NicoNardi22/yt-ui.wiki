@@ -1,5 +1,5 @@
 ## Ticket 🎫 
-[N° of ticket](url)
+N° of ticket with url
 
 ## What did I do? 👷‍♀️ 
 Detail your PR progress 
